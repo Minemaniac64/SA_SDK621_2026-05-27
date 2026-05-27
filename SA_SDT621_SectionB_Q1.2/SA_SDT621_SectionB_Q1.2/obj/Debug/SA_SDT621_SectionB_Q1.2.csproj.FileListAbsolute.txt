@@ -1,0 +1,10 @@
+C:\Users\Hercules\source\repos\SA_SDT621_SectionB_Q1.2\SA_SDT621_SectionB_Q1.2\bin\Debug\SA_SDT621_SectionB_Q1.2.exe.config
+C:\Users\Hercules\source\repos\SA_SDT621_SectionB_Q1.2\SA_SDT621_SectionB_Q1.2\bin\Debug\SA_SDT621_SectionB_Q1.2.exe
+C:\Users\Hercules\source\repos\SA_SDT621_SectionB_Q1.2\SA_SDT621_SectionB_Q1.2\bin\Debug\SA_SDT621_SectionB_Q1.2.pdb
+C:\Users\Hercules\source\repos\SA_SDT621_SectionB_Q1.2\SA_SDT621_SectionB_Q1.2\obj\Debug\SA_SDT621_SectionB_Q1.2.csproj.AssemblyReference.cache
+C:\Users\Hercules\source\repos\SA_SDT621_SectionB_Q1.2\SA_SDT621_SectionB_Q1.2\obj\Debug\SA_SDT621_SectionB_Q1._2.Form1.resources
+C:\Users\Hercules\source\repos\SA_SDT621_SectionB_Q1.2\SA_SDT621_SectionB_Q1.2\obj\Debug\SA_SDT621_SectionB_Q1._2.Properties.Resources.resources
+C:\Users\Hercules\source\repos\SA_SDT621_SectionB_Q1.2\SA_SDT621_SectionB_Q1.2\obj\Debug\SA_SDT621_SectionB_Q1.2.csproj.GenerateResource.cache
+C:\Users\Hercules\source\repos\SA_SDT621_SectionB_Q1.2\SA_SDT621_SectionB_Q1.2\obj\Debug\SA_SDT621_SectionB_Q1.2.csproj.CoreCompileInputs.cache
+C:\Users\Hercules\source\repos\SA_SDT621_SectionB_Q1.2\SA_SDT621_SectionB_Q1.2\obj\Debug\SA_SDT621_SectionB_Q1.2.exe
+C:\Users\Hercules\source\repos\SA_SDT621_SectionB_Q1.2\SA_SDT621_SectionB_Q1.2\obj\Debug\SA_SDT621_SectionB_Q1.2.pdb
